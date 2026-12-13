@@ -1,0 +1,40 @@
+# Formalized-UA-Law
+
+Числа з українських законів, перевірені в Lean 4. Кожен репозиторій бере число, уже написане в офіційному тексті, і доводить про нього властивості ядром Lean, без Mathlib і без власних аксіом.
+
+Це не юридична консультація і не тлумачення закону. Теорема фіксує властивість формулювання; чи є вона дефектом, вирішують юристи й законодавець.
+
+## Три шари
+
+| Шар | Репозиторій | Що в ньому |
+| --- | --- | --- |
+| Корпус | [source-of-truth](https://github.com/Formalized-UA-Law/source-of-truth) | Знімок офіційних текстів актів України з відкритих даних Верховної Ради |
+| Каркас | [skeleton](https://github.com/Formalized-UA-Law/skeleton) | Нормативний каркас десяти актів: статті, посилання, перевірка в Lean 4 |
+| Зрізи | тринадцять репозиторіїв нижче | Арифметика окремих норм над корпусом і каркасом |
+
+Кожен зріз незалежний: він фіксує коміт корпусу й коміт каркаса, повторно розбирає текст і звіряє його зі збереженими даними. Спільного пакета між зрізами немає.
+
+## Зрізи
+
+| Репозиторій | Акт | Що формалізовано |
+| --- | --- | --- |
+| [kpk-deadlines](https://github.com/Formalized-UA-Law/kpk-deadlines) | КПК | Строки: години і дні, які вже написані числом |
+| [tspk-deadlines](https://github.com/Formalized-UA-Law/tspk-deadlines) | ЦПК | Строки: години і дні, які вже написані числом |
+| [kas-deadlines](https://github.com/Formalized-UA-Law/kas-deadlines) | КАС | Строки: години і дні, які вже написані числом |
+| [civil-limitation](https://github.com/Formalized-UA-Law/civil-limitation) | ЦК | Позовна давність: роки і місяці, які вже написані числом |
+| [civil-succession](https://github.com/Formalized-UA-Law/civil-succession) | ЦК | Спадкування за законом: черги і частки як функції |
+| [family-alimony](https://github.com/Formalized-UA-Law/family-alimony) | СК | Частки аліментів: чверть, третина і половина заробітку |
+| [kupap-fines](https://github.com/Formalized-UA-Law/kupap-fines) | КУпАП | Штрафи в неоподатковуваних мінімумах: точні межі |
+| [criminal-sanctions](https://github.com/Formalized-UA-Law/criminal-sanctions) | КК | Санкції: строки позбавлення волі і штрафи в мінімумах |
+| [criminal-community](https://github.com/Formalized-UA-Law/criminal-community) | КК | Громадські роботи: строки в годинах |
+| [criminal-restriction](https://github.com/Formalized-UA-Law/criminal-restriction) | КК | Обмеження волі: строки в роках |
+| [criminal-rights](https://github.com/Formalized-UA-Law/criminal-rights) | КК | Позбавлення права: строки в роках |
+| [criminal-probation](https://github.com/Formalized-UA-Law/criminal-probation) | КК | Пробаційний нагляд: строки в роках |
+| [theft-thresholds](https://github.com/Formalized-UA-Law/theft-thresholds) | КУпАП, КК | Пороги вартості: усі умови в мінімумах, стики меж і перевірені поправки |
+
+## Що означає «перевірено»
+
+- Lean 4.36.0, без Mathlib. У джерелах немає `sorry`, `admit`, `native_decide` і власних аксіом; дозволені лише `propext`, `Classical.choice` і `Quot.sound`.
+- У кожному репозиторії `tools/verify.py` після `lake build` друкує аксіоми кожної теореми і звіряє дані зі свіжим розбором тексту.
+- Lean доводить властивості вже зібраних списків і функцій. Зв'язок із текстом Ради тримає Python: хеш офіційного HTML, коміт корпусу й повторний розбір. Рівність довжини списку через `rfl` не є звірянням із текстом Ради.
+- Одиниці не перераховуються одна в одну, а офіційні прогалини нумерації статей не заповнюються.
