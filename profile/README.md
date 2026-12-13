@@ -47,8 +47,8 @@
 | [tspk-references](https://github.com/Formalized-UA-Law/tspk-references) | ЦПК | Частини статей 152, 141, 187, 212; пункт 7 статті 165 без наслідку; непідсудність названо двічі; адвокат у статтях 293 і 341 |
 | [land-references](https://github.com/Formalized-UA-Law/land-references) | ЗК | Зсунуті посилання на абзаци; оренда 5 років проти мінімуму 7; розстрочення і ціна пункту 6-1 проти статті 128; ставок рівно в 3 гектари; прикордонна смуга |
 | [constitution-thresholds](https://github.com/Formalized-UA-Law/constitution-thresholds) | Конституція | Пороги в голосах (150, 225, 226, 300, 338), склад Вищої ради правосуддя і Конституційного Суду, референдум, вік судді, строк і вибори, слідча комісія в імпічменті |
-| [criminal-references](https://github.com/Formalized-UA-Law/criminal-references) | КК | Внутрішні посилання: 745 посилань, розбіжностей немає |
-| [kupap-references](https://github.com/Formalized-UA-Law/kupap-references) | КУпАП | Внутрішні посилання: стаття 255 → виключені статті 186-2 і 186-4 |
+| [criminal-references](https://github.com/Formalized-UA-Law/criminal-references) | КК | Посилання чисті; арешт поза військовим розділом, два пороги для статті 232-2, стаття 436-1 у статті 96-9, м’якші кваліфіковані частини статей 232-3, 248, 421 |
+| [kupap-references](https://github.com/Formalized-UA-Law/kupap-references) | КУпАП | Виключені статті у статті 255; стаття 173-3 і частина третя статті 154 без органу; дві справи у двох органів; доба проти трьох діб; м’якші повторні порушення |
 
 ## Що означає «перевірено»
 
