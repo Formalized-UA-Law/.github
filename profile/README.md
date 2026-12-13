@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | Корпус | [source-of-truth](https://github.com/Formalized-UA-Law/source-of-truth) | Знімок офіційних текстів актів України з відкритих даних Верховної Ради |
 | Каркас | [skeleton](https://github.com/Formalized-UA-Law/skeleton) | Нормативний каркас десяти актів: статті, посилання, перевірка в Lean 4 |
-| Зрізи | чотирнадцять репозиторіїв нижче | Арифметика окремих норм над корпусом і каркасом |
+| Зрізи | п’ятнадцять репозиторіїв нижче | Арифметика окремих норм над корпусом і каркасом |
 
 Кожен зріз незалежний: він фіксує коміт корпусу й коміт каркаса, повторно розбирає текст і звіряє його зі збереженими даними. Спільного пакета між зрізами немає.
 
@@ -23,7 +23,7 @@
 | [kas-deadlines](https://github.com/Formalized-UA-Law/kas-deadlines) | КАС | Строки: години і дні, які вже написані числом |
 | [civil-limitation](https://github.com/Formalized-UA-Law/civil-limitation) | ЦК | Позовна давність: роки і місяці, які вже написані числом |
 | [civil-succession](https://github.com/Formalized-UA-Law/civil-succession) | ЦК | Спадкування за законом: черги і частки як функції |
-| [family-alimony](https://github.com/Formalized-UA-Law/family-alimony) | СК | Частки аліментів (чверть, третина, половина заробітку) проти підлоги і стелі в прожиткових мінімумах |
+| [family-alimony](https://github.com/Formalized-UA-Law/family-alimony) | СК | Частки аліментів (чверть, третина, половина заробітку) проти підлоги і стелі в прожиткових мінімумах; пеня статті 196 |
 | [kupap-fines](https://github.com/Formalized-UA-Law/kupap-fines) | КУпАП | Штрафи в неоподатковуваних мінімумах: точні межі |
 | [criminal-sanctions](https://github.com/Formalized-UA-Law/criminal-sanctions) | КК | Санкції: строки позбавлення волі і штрафи в мінімумах |
 | [criminal-community](https://github.com/Formalized-UA-Law/criminal-community) | КК | Громадські роботи: строки в годинах |
@@ -32,6 +32,7 @@
 | [criminal-probation](https://github.com/Formalized-UA-Law/criminal-probation) | КК | Пробаційний нагляд: строки в роках |
 | [criminal-conversion](https://github.com/Formalized-UA-Law/criminal-conversion) | КК | Співвідношення видів покарань за статтею 72, перевірені на узгодженість, і складання за статтями 70–71 |
 | [theft-thresholds](https://github.com/Formalized-UA-Law/theft-thresholds) | КУпАП, КК | Пороги вартості: усі умови в мінімумах, стики меж і перевірені поправки |
+| [procedure-thresholds](https://github.com/Formalized-UA-Law/procedure-thresholds) | ЦПК, КАС, КПК | Пороги в прожиткових мінімумах: умови, зіставлення пар і дужки статті 180 КПК |
 
 ## Що означає «перевірено»
 
