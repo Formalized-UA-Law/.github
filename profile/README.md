@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | Корпус | [source-of-truth](https://github.com/Formalized-UA-Law/source-of-truth) | Знімок офіційних текстів актів України з відкритих даних Верховної Ради |
 | Каркас | [skeleton](https://github.com/Formalized-UA-Law/skeleton) | Нормативний каркас десяти актів: статті, посилання, перевірка в Lean 4 |
-| Зрізи | двадцять один репозиторій нижче | Арифметика окремих норм над корпусом і каркасом |
+| Зрізи | тридцять один репозиторій нижче | Арифметика окремих норм над корпусом і каркасом |
 
 Кожен зріз незалежний: він фіксує коміт корпусу й коміт каркаса, повторно розбирає текст і звіряє його зі збереженими даними. Спільного пакета між зрізами немає.
 
@@ -39,6 +39,16 @@
 | [criminal-fine-replacement](https://github.com/Formalized-UA-Law/criminal-fine-replacement) | КК | Заміна несплаченого штрафу громадськими й виправними роботами або позбавленням волі |
 | [criminal-caps](https://github.com/Formalized-UA-Law/criminal-caps) | КК | Частки статей 68 і 69-1 та стелі для неповнолітніх проти найнижчого строку санкції |
 | [criminal-release](https://github.com/Formalized-UA-Law/criminal-release) | КК | Частки умовно-дострокового звільнення і заміни покарання; корупційні правопорушення за приміткою до статті 45 |
+| [family-references](https://github.com/Formalized-UA-Law/family-references) | СК | Внутрішні посилання: стаття 136 → виключена стаття 127; два переліки статей зі строками |
+| [kpk-references](https://github.com/Formalized-UA-Law/kpk-references) | КПК | Внутрішні посилання: шість посилань на частину третю статті 545, посилання на неіснуючі частини й пункти; три години проти 72 і 24 у статті 298-2 |
+| [labor-references](https://github.com/Formalized-UA-Law/labor-references) | КЗпП | Внутрішні посилання: неперенумеровані частини статті 179, статті 37 і 49-3, два пункти 13 у статті 40 |
+| [civil-references](https://github.com/Formalized-UA-Law/civil-references) | ЦК | Внутрішні посилання: виключені статті 147 і 1100, частини статті 153 |
+| [kas-references](https://github.com/Formalized-UA-Law/kas-references) | КАС | Внутрішні посилання і парні норми: стаття 270 проти статей 282 і 283-2, переліки статей 283 і 371, винятки статей 20 і 22 |
+| [tspk-references](https://github.com/Formalized-UA-Law/tspk-references) | ЦПК | Внутрішні посилання: частини статей 152 і 141, підстави відмови у видачі судового наказу без наслідку |
+| [land-references](https://github.com/Formalized-UA-Law/land-references) | ЗК | Внутрішні посилання на абзаци після змін; оренда на п’ять років проти мінімуму в сім; ставок рівно в 3 гектари |
+| [constitution-thresholds](https://github.com/Formalized-UA-Law/constitution-thresholds) | Конституція | Пороги голосування в голосах (150, 225, 226, 300, 338), склад Вищої ради правосуддя і Конституційного Суду, умови референдуму |
+| [criminal-references](https://github.com/Formalized-UA-Law/criminal-references) | КК | Внутрішні посилання: 745 посилань, розбіжностей немає |
+| [kupap-references](https://github.com/Formalized-UA-Law/kupap-references) | КУпАП | Внутрішні посилання: стаття 255 → виключені статті 186-2 і 186-4 |
 
 ## Що означає «перевірено»
 
