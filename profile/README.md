@@ -39,14 +39,14 @@
 | [criminal-fine-replacement](https://github.com/Formalized-UA-Law/criminal-fine-replacement) | КК | Заміна несплаченого штрафу громадськими й виправними роботами або позбавленням волі |
 | [criminal-caps](https://github.com/Formalized-UA-Law/criminal-caps) | КК | Частки статей 68 і 69-1 та стелі для неповнолітніх проти найнижчого строку санкції |
 | [criminal-release](https://github.com/Formalized-UA-Law/criminal-release) | КК | Частки умовно-дострокового звільнення і заміни покарання; корупційні правопорушення за приміткою до статті 45 |
-| [family-references](https://github.com/Formalized-UA-Law/family-references) | СК | Внутрішні посилання: стаття 136 → виключена стаття 127; два переліки статей зі строками |
-| [kpk-references](https://github.com/Formalized-UA-Law/kpk-references) | КПК | Внутрішні посилання: шість посилань на частину третю статті 545, посилання на неіснуючі частини й пункти; три години проти 72 і 24 у статті 298-2 |
-| [labor-references](https://github.com/Formalized-UA-Law/labor-references) | КЗпП | Внутрішні посилання: неперенумеровані частини статті 179, статті 37 і 49-3, два пункти 13 у статті 40 |
-| [civil-references](https://github.com/Formalized-UA-Law/civil-references) | ЦК | Внутрішні посилання: виключені статті 147 і 1100, частини статті 153 |
-| [kas-references](https://github.com/Formalized-UA-Law/kas-references) | КАС | Внутрішні посилання і парні норми: стаття 270 проти статей 282 і 283-2, переліки статей 283 і 371, винятки статей 20 і 22 |
-| [tspk-references](https://github.com/Formalized-UA-Law/tspk-references) | ЦПК | Внутрішні посилання: частини статей 152 і 141, підстави відмови у видачі судового наказу без наслідку |
-| [land-references](https://github.com/Formalized-UA-Law/land-references) | ЗК | Внутрішні посилання на абзаци після змін; оренда на п’ять років проти мінімуму в сім; ставок рівно в 3 гектари |
-| [constitution-thresholds](https://github.com/Formalized-UA-Law/constitution-thresholds) | Конституція | Пороги голосування в голосах (150, 225, 226, 300, 338), склад Вищої ради правосуддя і Конституційного Суду, умови референдуму |
+| [family-references](https://github.com/Formalized-UA-Law/family-references) | СК | Посилання на виключену статтю 127; переліки статті 20 і пункту 2-1; стаття 38 без статті 30; позов дитини з повноліття проти 14 років |
+| [kpk-references](https://github.com/Formalized-UA-Law/kpk-references) | КПК | Шість посилань на частину третю статті 545, неіснуючі частини й пункти; три години проти 72 і 24 у статті 298-2; військові статті у статті 216 |
+| [labor-references](https://github.com/Formalized-UA-Law/labor-references) | КЗпП | Неперенумеровані частини статті 179, статті 37 і 49-3, два пункти 13; надурочні роботи у статтях 62, 64 і 63, 220 |
+| [civil-references](https://github.com/Formalized-UA-Law/civil-references) | ЦК | Виключені статті 147 і 1100, частини статті 153; потерпілий, який не працював, у статтях 1195 і 1197 |
+| [kas-references](https://github.com/Formalized-UA-Law/kas-references) | КАС | Стаття 270 проти статей 282 і 283-2; переліки негайного виконання; колегія з трьох проти п’яти суддів; винятки статей 20 і 22 |
+| [tspk-references](https://github.com/Formalized-UA-Law/tspk-references) | ЦПК | Частини статей 152 і 141; пункт 7 статті 165 без наслідку; непідсудність названо двічі; адвокат у статтях 293 і 341 |
+| [land-references](https://github.com/Formalized-UA-Law/land-references) | ЗК | Зсунуті посилання на абзаци; оренда 5 років проти мінімуму 7; розстрочення 10 і 30 років проти межі 5; ставок рівно в 3 гектари |
+| [constitution-thresholds](https://github.com/Formalized-UA-Law/constitution-thresholds) | Конституція | Пороги в голосах (150, 225, 226, 300, 338), склад Вищої ради правосуддя і Конституційного Суду, референдум, вік судді, строк і вибори |
 | [criminal-references](https://github.com/Formalized-UA-Law/criminal-references) | КК | Внутрішні посилання: 745 посилань, розбіжностей немає |
 | [kupap-references](https://github.com/Formalized-UA-Law/kupap-references) | КУпАП | Внутрішні посилання: стаття 255 → виключені статті 186-2 і 186-4 |
 
