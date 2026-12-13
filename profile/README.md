@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | Корпус | [source-of-truth](https://github.com/Formalized-UA-Law/source-of-truth) | Знімок офіційних текстів актів України з відкритих даних Верховної Ради |
 | Каркас | [skeleton](https://github.com/Formalized-UA-Law/skeleton) | Нормативний каркас десяти актів: статті, посилання, перевірка в Lean 4 |
-| Зрізи | двадцять репозиторіїв нижче | Арифметика окремих норм над корпусом і каркасом |
+| Зрізи | двадцять один репозиторій нижче | Арифметика окремих норм над корпусом і каркасом |
 
 Кожен зріз незалежний: він фіксує коміт корпусу й коміт каркаса, повторно розбирає текст і звіряє його зі збереженими даними. Спільного пакета між зрізами немає.
 
@@ -34,6 +34,7 @@
 | [theft-thresholds](https://github.com/Formalized-UA-Law/theft-thresholds) | КУпАП, КК | Пороги вартості: усі умови в мінімумах, стики меж і перевірені поправки |
 | [procedure-thresholds](https://github.com/Formalized-UA-Law/procedure-thresholds) | ЦПК, КАС, КПК | Пороги в прожиткових мінімумах: умови, зіставлення пар і дужки статті 180 КПК |
 | [kupap-replacement](https://github.com/Formalized-UA-Law/kupap-replacement) | КУпАП | Заміна невідбутих громадських і виправних робіт штрафом або арештом, зіставлена зі штрафами санкцій |
+| [kupap-limits](https://github.com/Formalized-UA-Law/kupap-limits) | КУпАП | Межі стягнень статей 30–32-1 проти кожної санкції; строки статті 38 проти підвідомчості |
 | [criminal-gravity](https://github.com/Formalized-UA-Law/criminal-gravity) | КК | Тяжкість за статтею 12, давність і судимість; санкції, що починаються зі штрафу |
 | [criminal-fine-replacement](https://github.com/Formalized-UA-Law/criminal-fine-replacement) | КК | Заміна несплаченого штрафу громадськими й виправними роботами або позбавленням волі |
 | [criminal-caps](https://github.com/Formalized-UA-Law/criminal-caps) | КК | Частки статей 68 і 69-1 та стелі для неповнолітніх проти найнижчого строку санкції |
