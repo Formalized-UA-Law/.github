@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | Корпус | [source-of-truth](https://github.com/Formalized-UA-Law/source-of-truth) | Знімок офіційних текстів актів України з відкритих даних Верховної Ради |
 | Каркас | [skeleton](https://github.com/Formalized-UA-Law/skeleton) | Нормативний каркас десяти актів: статті, посилання, перевірка в Lean 4 |
-| Зрізи | тринадцять репозиторіїв нижче | Арифметика окремих норм над корпусом і каркасом |
+| Зрізи | чотирнадцять репозиторіїв нижче | Арифметика окремих норм над корпусом і каркасом |
 
 Кожен зріз незалежний: він фіксує коміт корпусу й коміт каркаса, повторно розбирає текст і звіряє його зі збереженими даними. Спільного пакета між зрізами немає.
 
@@ -30,6 +30,7 @@
 | [criminal-restriction](https://github.com/Formalized-UA-Law/criminal-restriction) | КК | Обмеження волі: строки в роках |
 | [criminal-rights](https://github.com/Formalized-UA-Law/criminal-rights) | КК | Позбавлення права: строки в роках |
 | [criminal-probation](https://github.com/Formalized-UA-Law/criminal-probation) | КК | Пробаційний нагляд: строки в роках |
+| [criminal-conversion](https://github.com/Formalized-UA-Law/criminal-conversion) | КК | Співвідношення видів покарань за статтею 72: таблиця, перевірена на узгодженість |
 | [theft-thresholds](https://github.com/Formalized-UA-Law/theft-thresholds) | КУпАП, КК | Пороги вартості: усі умови в мінімумах, стики меж і перевірені поправки |
 
 ## Що означає «перевірено»
